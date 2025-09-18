@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do you love me?</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #ffb6c1; /* Pink background */
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        #questionContainer {
+            position: relative;
+            width: 300px;
+            height: 350px; /* Increased height to fit the GIF */
+        }
+        #questionContainer img {
+            width: 150px; /* Adjust size as needed */
+            height: auto;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #444;
+        }
+        button {
+            position: absolute;
+            top: 80%; /* Adjusted button position */
+            cursor: pointer;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        #yesBtn {
+            left: 20%;
+        }
+        #noBtn {
+            left: 60%;
+        }
+        #gifContainer {
+            display: none; /* This is where the second GIF will go after clicking Yes */
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="questionContainer">
+        <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWd5ZWJtdmU1Mm1rdnl3dnllZ2htcXhjcXI2OHJqYm9mOXNxZDUwMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Lv2VhwHrt6ljhvZ6LF/giphy.webp" alt="Cute GIF" style="display:block;">
+        <h1>Do you love me?</h1>
+        <button id="yesBtn">Yes</button>
+        <button id="noBtn">No</button>
+    </div>
+    <div id="gifContainer">
+        <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbThkbTVyZTRpZmlwYnYzNmkzcmkxenFzM3hlZG5wZDBjd3JsN2R1YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Ie4CIIvQS0bk3zwZlM/giphy.gif" alt="Result GIF">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
